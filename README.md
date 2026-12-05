@@ -1,4 +1,4 @@
-# 📚 BookApp
+# 📚 BookShelf
 
 A Goodreads-style book social app built as a Database Systems semester project at NUST, Spring 2026.
 
@@ -121,7 +121,7 @@ Open [http://localhost:3000](http://localhost:3000)
 ## Project Structure
 
 ```
-BookApp/
+BookShelf/
 ├── backend/
 │   ├── app.js          ← Express entry point
 │   ├── db.js           ← MySQL connection pool
