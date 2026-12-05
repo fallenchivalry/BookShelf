@@ -142,14 +142,6 @@ BookApp/
 
 ---
 
-## Team
-
-| Name | Role |
-|------|------|
-| M. Uzair Nadeem | Backend, DB, Frontend |
-| Shayan Ahmed Siddiqui | Backend, DB, Frontend |
-| Nabiha Iftikhar | Backend, DB, Frontend |
-
 **Course:** CS220 — Database Systems
 **Institution:** NUST
 **Semester:** Spring 2026
